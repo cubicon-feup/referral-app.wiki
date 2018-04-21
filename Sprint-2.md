@@ -1,5 +1,3 @@
-# Sprint2
-
 #### Start-date: 12/03/18
 #### End-date: 25/03/18
 
