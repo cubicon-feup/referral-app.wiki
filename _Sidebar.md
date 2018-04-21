@@ -9,6 +9,7 @@
 
 ## Useful
 * [Pull Request Temaplate](https://github.com/cubicon-feup/referral-app/wiki/Pull-Request-Template)
+* [Elixir Coding Standards](https://github.com/cubicon-feup/referral-app/wiki/Elixir-Coding-Standards)
 
 ## Sprints
 * [Sprint 0](https://github.com/cubicon-feup/referral-app/wiki/Sprint-0)
