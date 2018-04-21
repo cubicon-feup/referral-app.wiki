@@ -1,15 +1,13 @@
-#### Start-date: 26/02/18
-#### End-date: 11/03/18
+#### Start-date: 09/04/18
+#### End-date: 22/04/18
 
 ## Development Team
 - Bruno Barros
 - Bruno Marques
-- Carolina Couto
 - Duarte Brandão
 - João Costa
 - João Ferreira
 - Pedro Costa
-- Rafael Piloto
 
 ## Sprint Goal
 Preparing the first deliverable, manufacturing the project plan.
