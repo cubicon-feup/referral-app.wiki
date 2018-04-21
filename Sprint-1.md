@@ -47,6 +47,7 @@ For the other features, we were a bit optimistic about their completion, the tea
 ### Start
 The team needs to continue finding time to discuss important subjects together.
 
+### Stop
 
 ### Continue
 The team was able to communicate and discuss the matters with ease and adjust the plan to everyone's satisfaction
