@@ -8,7 +8,7 @@
 * [System Requirements Specification](https://drive.google.com/open?id=15mNFdkp34GfsJw6FWSyjzWBOs4QRkbaO)
 
 ## Useful
-* [Pull Request Temaplate](https://github.com/cubicon-feup/referral-app/wiki/Pull-Request-Template)
+* [Pull Request Template](https://github.com/cubicon-feup/referral-app/wiki/Pull-Request-Template)
 * [Elixir Coding Standards](https://github.com/cubicon-feup/referral-app/wiki/Elixir-Coding-Standards)
 
 ## Sprints
