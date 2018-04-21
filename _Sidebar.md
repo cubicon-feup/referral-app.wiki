@@ -1,6 +1,6 @@
 ## Servers
-#### [Staging](https://cubicon-b-dev.nanoapp.io/)
-#### [Production](https://cubicon-b.nanoapp.io/)
+* [Staging](https://cubicon-b-dev.nanoapp.io/)
+* [Production](https://cubicon-b.nanoapp.io/)
 
 ## [Getting Started](https://github.com/cubicon-feup/referral-app/wiki/Gettig-Started)
 
