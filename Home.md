@@ -1,6 +1,6 @@
 ## Servers
-#### [Staging](https://cubicon-b-dev.nanoapp.io/)
-#### [Production](https://cubicon-b.nanoapp.io/)
+#### [![Build Status](https://travis-ci.org/cubicon-feup/referral-app.svg?branch=develop)](https://travis-ci.org/cubicon-feup/referral-app) [Staging](https://cubicon-b-dev.nanoapp.io/)
+#### [![Build Status](https://travis-ci.org/cubicon-feup/referral-app.svg?branch=master)](https://travis-ci.org/cubicon-feup/referral-app) [Production](https://cubicon-b.nanoapp.io/)
 
 ## Documents
 * [Acceptance Test Plan](https://drive.google.com/open?id=12b-jlWnXm5IUvlWUE8V8CfJ7g-5216Nj)
