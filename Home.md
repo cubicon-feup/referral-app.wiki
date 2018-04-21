@@ -2,6 +2,8 @@
 #### [![Build Status](https://travis-ci.org/cubicon-feup/referral-app.svg?branch=develop)](https://travis-ci.org/cubicon-feup/referral-app) [Staging](https://cubicon-b-dev.nanoapp.io/)
 #### [![Build Status](https://travis-ci.org/cubicon-feup/referral-app.svg?branch=master)](https://travis-ci.org/cubicon-feup/referral-app) [Production](https://cubicon-b.nanoapp.io/)
 
+## [Getting Started](https://github.com/cubicon-feup/referral-app/wiki/Gettig-Started)
+
 ## Documents
 * [Acceptance Test Plan](https://drive.google.com/open?id=12b-jlWnXm5IUvlWUE8V8CfJ7g-5216Nj)
 * [Software Architecture Document](https://drive.google.com/open?id=1goQgnEtB-goRyK3xJ8b7tCCVoTeCNT_Q)
