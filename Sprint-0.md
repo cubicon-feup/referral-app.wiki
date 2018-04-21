@@ -3,11 +3,11 @@
 
 ## Development Team
 - Bruno Barros
-- Bruno Marques
-- Duarte Brandão
+- Bruno Marques - Scrum Master
+- Duarte Brandão - Team Leader
 - João Costa
 - João Ferreira
-- Pedro Costa
+- Pedro Costa - CTO
 
 ## Sprint Goal
 The main objective was setting up the project framework as well as creating the pipeline for Continous Integration/Deployment. 
@@ -26,6 +26,8 @@ We used nanobox.io for deployment, which containerises our application making it
 
 In the end, we have had the full project setup, with a containerized environment that runs on any computer with docker and a CI/CD that automatically deploys to the production and staging servers.
 
+The team also took the time to attend a Phoenix+Elixir workshop given by Bitmaker at FEUP and organized by [NIAEFEUP](https://ni.fe.up.pt/).
+
 Production server: https://cubicon-b.nanoapp.io/
 Staging server: https://cubicon-b-dev.nanoapp.io/
 
@@ -33,11 +35,13 @@ Staging server: https://cubicon-b-dev.nanoapp.io/
 ## Sprint Retrospective
 
 ### Start
-The team needs to continue finding time to discuss important subjects together.
+The team needs to start understanding the framework and the Elixir language.
 
+### Stop
+The team needs to stop spending so much time debating technical subjects in depth that will only be addressed in the future and focus on the current challenges.
 
 ### Continue
-The team was able to communicate and discuss the matters with ease and adjust the plan to everyone's satisfaction
+The team was able to communicate and discuss the matters with ease and adjust the plan to everyone's satisfaction.
 
 
 
