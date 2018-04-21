@@ -4,12 +4,10 @@
 ## Development Team
 - Bruno Barros
 - Bruno Marques
-- Carolina Couto
 - Duarte Brandão
 - João Costa
 - João Ferreira
 - Pedro Costa
-- Rafael Piloto
 
 ## Sprint Goal
 Preparing the first deliverable, manufacturing the project plan.
