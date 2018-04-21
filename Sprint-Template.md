@@ -2,9 +2,12 @@
 #### End-date: 06/04/18
 
 ## Development Team
-- Duarte Brandão
-- Pedro Costa
-- ...
+- Bruno Barros
+- Bruno Marques - Scrum Master
+- Duarte Brandão - Team Leader
+- João Costa
+- João Ferreira
+- Pedro Costa - CTO
 
 ## Sprint Goal
 
