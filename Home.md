@@ -12,9 +12,8 @@
 ## Useful
 * [Phoenix Framework Documentation](https://hexdocs.pm/phoenix/Phoenix.html)
 * [Elixir Documentation](https://hexdocs.pm/elixir/Kernel.html)
-* [Elixir Coding Standards](http://elixir.community/styleguide)
-* [JavaScript Coding Standards](https://github.com/airbnb/javascript)
-* [Pull Request Template](https://github.com/cubicon-feup/referral-app/wiki/Pull-Request-Template)
+* [Elixir Style Guide](http://elixir.community/styleguide)
+* [JavaScript Style Guide](https://github.com/airbnb/javascript)
 
 ## Sprints
 * [Sprint 0](https://github.com/cubicon-feup/referral-app/wiki/Sprint-0)
