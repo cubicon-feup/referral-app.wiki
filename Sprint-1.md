@@ -37,7 +37,7 @@ We were able to finish setting up all the database schemas based on the UML that
 
 We finished implementing authentication and user creation, following the best security patterns for password hashing protection, cross request forgery and other common vulnerabilities. We also added support for multiple languages, with .po files, either by adding /en/ or /pt/ to the beginning of the URL and then storing the chosen language in the user session. Although we did not translate all the elements of the website at this point.
 
-For the other features, we were a bit optimistic about their completion, the team is facing a new language with a different paradigm (functional) which resulted in a high learning curve. Nevertheless, the team is enjoying and is quickly adapting itself this technical challenge.
+For the other features, we were a bit optimistic about their completion, the team is facing a new language with a different paradigm (functional) which resulted in a high learning curve. Nevertheless, the team is enjoying and is quickly adapting itself to this technical challenge.
 
 
 ## Sprint Retrospective
