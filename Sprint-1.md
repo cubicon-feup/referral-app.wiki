@@ -24,12 +24,12 @@ This is the first phase of features and user stories development, so the main ob
 ## Sprint Backlog
 | User Story        | Weight           | Status  |
 | ------------- |:-------------:| -----:|
-| 1 - As an Brand, I want to create a new account, so that I can use the system.      | 8 | 0% |
-| 2 - As a Brand, I want to invite an Influencer, so that the Influencer becomes part of the my network.    | 8 | 0% |
-| 3 - As a Brand, I want to register a money payment, to adjust the Influencer earnings. | 8 | 0% |
+| 1 - As an Brand, I want to create a new account, so that I can use the system.      | 2 | 0% |
+| 2 - As a Brand, I want to invite an Influencer, so that the Influencer becomes part of the my network.    | 3 | 0% |
+| 3 - As a Brand, I want to register a money payment, to adjust the Influencer earnings. | 3 | 0% |
 | 31 - As a Brand, I want to create a new Influencer voucher, so that it can be shared by the Influencer and used in my online store. | 8 | 0% |
-| 4 - As a Brand, I want to register the dispatch of a set of products, to adjust the Influencer earnings. | 8 | 0% |
-| 11 - As a Brand, I want to know how much I have spent in referral marketing, so that I can know if it is being profitable. | 8 | 0% |
+| 4 - As a Brand, I want to register the dispatch of a set of products, to adjust the Influencer earnings. | 3 | 0% |
+| 11 - As a Brand, I want to know how much I have spent in referral marketing, so that I can know if it is being profitable. | 5 | 0% |
 
 
 ## Sprint Review
