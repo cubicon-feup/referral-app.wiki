@@ -58,4 +58,4 @@ The team was able to communicate and discuss the matters with ease and adjust th
 | 3 - As a Brand, I want to register a money payment, to adjust the Influencer earnings. | 8 | 60% |
 | 31 - As a Brand, I want to create a new Influencer voucher, so that it can be shared by the Influencer and used in my online store. | 8 | 0% |
 | 4 - As a Brand, I want to register the dispatch of a set of products, to adjust the Influencer earnings. | 8 | 60% |
-| 11 - As a Brand, I want to know how much I have spent in referral marketing, so that I can know if it is being profitable. | 8 | 0% |
+| 11 - As a Brand, I want to know how much I have spent in referral marketing, so that I can know if it is being profitable. | 8 | 90% |
