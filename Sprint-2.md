@@ -34,7 +34,7 @@ This sprint we plan of completing all the integrations with Shopify, have a work
 In this sprint we were able to implement the wallet system to facilitate the tracking of earnings by the influencers.
 We couldn't completely finish the implementation of the dashboard/metrics for the users over the lack of some needed tracking variables for the effect, still we pleased with the progress done and are optimistic with the implementation of some more variable to help achieve the desired effect.
 Integration with Shopify was finished successfully, we now have to polish some details in order to maximize stability within these operations.
-Front end integration is progressing with a few bumps on the road, but we were still able to accomplish around 40% of pages in this sprint, we hope to continue this work on the next sprint
+Front end integration is progressing with a few bumps on the road, but we were still able to accomplish around 40% of pages in this sprint, we hope to continue this work on the next sprint.
 
 
 ## Sprint Retrospective
