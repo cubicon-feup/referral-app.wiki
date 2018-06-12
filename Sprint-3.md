@@ -30,6 +30,7 @@ In this sprint we plan to continue integrating our features with the fronted of 
 
 ## Sprint Review
 
+We ran into some issues regarding the defined user stories, we found that even though they represent the appropriate features, they don't translate well into individual tasks over the structure of the used framework, which has made the assignment of tasks complicated.
 
 
 ## Sprint Retrospective
