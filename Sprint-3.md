@@ -30,8 +30,7 @@ In this sprint we plan to continue integrating our features with the fronted of 
 
 ## Sprint Review
 
-We ran into some issues regarding the defined user stories, we found that even though they represent the appropriate features, they don't translate well into individual tasks over the structure of the used framework, which has made the assignment of tasks complicated.
-
+We ran into some issues regarding the defined user stories, we found that even though they represent the appropriate features, they don't translate well into individual tasks over the structure of the used framework, which has made the assignment of tasks complicated. We are still struggling with the test implementation, since it is slowing down the merging process.
 
 ## Sprint Retrospective
 
@@ -46,7 +45,7 @@ We ran into some issues regarding the defined user stories, we found that even t
 | User Story        | Weight           | Status  |
 | ------------- |:-------------:| -----:|
 | 2 - As a Brand, I want to invite an Influencer, so that the Influencer becomes part of the my network.    | 3 | 100% |
-| 3 - As a Brand, I want to register a money payment, to adjust the Influencer earnings. | 3 | 60% |
-| 4 - As a Brand, I want to register the dispatch of a set of products, to adjust the Influencer earnings. | 3 | 60% |
-| 11 - As a Brand, I want to know how much I have spent in referral marketing, so that I can know if it is being profitable. | 5 | 90% |
+| 3 - As a Brand, I want to register a money payment, to adjust the Influencer earnings. | 3 | 100% |
+| 4 - As a Brand, I want to register the dispatch of a set of products, to adjust the Influencer earnings. | 3 | 100% |
+| 11 - As a Brand, I want to know how much I have spent in referral marketing, so that I can know if it is being profitable. | 5 | 100% |
 | 31 - As a Brand, I want to create a new Influencer voucher, so that it can be shared by the Influencer and used in my online store. | 8 | 80% |
