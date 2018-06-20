@@ -10,15 +10,14 @@
 - Pedro Costa - CTO
 
 ## Sprint Goal
-In this sprint we plan to continue integrating our features with the fronted of Inspiro, we plan to have a working statistics dashboard so that both brands and influencers may have access to information tracking their performance, finally we also plan on correcting some issues with our tests.
+In this sprint we plan to finish our front end views in order to have a presentable working prototype, we are also applying some polish to some aspects of the user interface in order to get them closer to the designed mockups, we will also take the opportunity to discuss with the client some last minute essential features for the prototype and finally cleanup our database and leave it ready for the demonstration.
 
 ## Sprint Planning
 
-- Continue front end integration 
-- Finish implementing wallet system for the influencer's account
-- Statistics dashboard
+- Finish front end integration
+- Polish user interface
 - Regulate database inconsistencies 
-- Fix tests
+- Attend to the final features required by the client
 
 ## Sprint Backlog
 | User Story        | Weight           | Status  |
