@@ -10,7 +10,7 @@
 - Pedro Costa - CTO
 
 ## Sprint Goal
-In this sprint we plan to finish our front end views in order to have a presentable working prototype, we are also applying some polish to some aspects of the user interface in order to get them closer to the designed mockups, we will also take the opportunity to discuss with the client some last minute essential features for the prototype and finally cleanup our database and leave it ready for the demonstration.
+In this sprint we plan to finish our front end views in order to have a presentable working prototype, we are also applying some polish to some aspects of the user interface in order to get them closer to the designed mock ups, we will also take the opportunity to discuss with the client some last minute essential features for the prototype and finally cleanup our database and leave it ready for the demonstration.
 
 ## Sprint Planning
 
@@ -27,7 +27,7 @@ In this sprint we plan to finish our front end views in order to have a presenta
 
 ## Sprint Review
 
-We ran into some issues regarding the defined user stories, we found that even though they represent the appropriate features, they don't translate well into individual tasks over the structure of the used framework, which has made the assignment of tasks complicated. We are still struggling with the test implementation, since it is slowing down the merging process. We managed to conclude most of the set user stories for the sprint and make progress on both the implementation of the dashboard and the frontend.
+In this sprint we managed to obtain a presentable prototype of the requested application and successfully managed to eliminate some bugs off the application and make it more stable before delivery.
 
 ## Sprint Retrospective
 
